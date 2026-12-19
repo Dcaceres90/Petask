@@ -7,7 +7,7 @@ import androidx.lifecycle.viewModelScope
 import com.deviar.petask.auth.data.GoogleAuthManager
 import com.deviar.petask.auth.domain.LoginUseCase
 import com.deviar.petask.auth.domain.ResetUseCase
-import com.deviar.petask.common.database.domain.usecase.GetUserUseCase
+import com.deviar.petask.common.account.domain.usecase.GetUserUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

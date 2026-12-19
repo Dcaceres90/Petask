@@ -1,6 +1,6 @@
 package com.deviar.petask.pet.domain.usecase
 
-import com.deviar.petask.common.database.data.PetRepository
+import com.deviar.petask.pet.data.PetRepository
 import javax.inject.Inject
 
 class FeedPetUseCase @Inject constructor(

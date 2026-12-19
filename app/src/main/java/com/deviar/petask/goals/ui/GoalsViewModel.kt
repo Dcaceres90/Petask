@@ -2,16 +2,16 @@ package com.deviar.petask.goals.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.deviar.petask.common.database.data.model.GoalType
-import com.deviar.petask.common.database.domain.usecase.UpdateCoinsUseCase
-import com.deviar.petask.common.database.domain.usecase.UpdateExpUseCase
+import com.deviar.petask.common.database.model.GoalType
+import com.deviar.petask.common.account.domain.usecase.UpdateCoinsUseCase
+import com.deviar.petask.common.account.domain.usecase.UpdateExpUseCase
 import com.deviar.petask.goals.ui.state.GoalUiState
 import com.deviar.petask.goals.ui.state.GoalsUiState
-import com.deviar.petask.goals.usecase.DeleteGoalUseCase
-import com.deviar.petask.goals.usecase.GetGoalsUseCase
-import com.deviar.petask.goals.usecase.SaveGoalUseCase
-import com.deviar.petask.goals.usecase.UpdateGoalUseCase
-import com.deviar.petask.goals.usecase.UpdateIsCompletedGoalUseCase
+import com.deviar.petask.goals.domain.usecase.DeleteGoalUseCase
+import com.deviar.petask.goals.domain.usecase.GetGoalsUseCase
+import com.deviar.petask.goals.domain.usecase.SaveGoalUseCase
+import com.deviar.petask.goals.domain.usecase.UpdateGoalUseCase
+import com.deviar.petask.goals.domain.usecase.UpdateIsCompletedGoalUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

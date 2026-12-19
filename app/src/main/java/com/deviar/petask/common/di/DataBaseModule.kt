@@ -2,11 +2,11 @@ package com.deviar.petask.common.di
 
 import android.content.Context
 import androidx.room.Room
-import com.deviar.petask.common.database.data.PetaskDataBase
-import com.deviar.petask.common.database.domain.dao.GoalDao
-import com.deviar.petask.common.database.domain.dao.PetDao
-import com.deviar.petask.common.database.domain.dao.TaskDao
-import com.deviar.petask.common.database.domain.dao.UserDao
+import com.deviar.petask.common.database.PetaskDataBase
+import com.deviar.petask.common.database.dao.GoalDao
+import com.deviar.petask.common.database.dao.PetDao
+import com.deviar.petask.common.database.dao.TaskDao
+import com.deviar.petask.common.database.dao.UserDao
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

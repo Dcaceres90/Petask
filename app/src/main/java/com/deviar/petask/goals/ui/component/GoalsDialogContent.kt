@@ -29,7 +29,7 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.deviar.petask.common.database.data.model.GoalType
+import com.deviar.petask.common.database.model.GoalType
 import com.deviar.petask.common.ui.components.button.AddMenuButton
 import com.deviar.petask.goals.ui.state.GoalUiState
 import com.deviar.petask.goals.ui.state.LocalNestedDialogState
