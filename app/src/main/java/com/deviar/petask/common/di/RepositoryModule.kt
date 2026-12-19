@@ -1,12 +1,12 @@
 package com.deviar.petask.common.di
 
 import com.deviar.petask.auth.data.AuthRepository
-import com.deviar.petask.common.database.data.PetRepository
-import com.deviar.petask.common.database.data.UserRepository
-import com.deviar.petask.common.database.data.GoalRepository
-import com.deviar.petask.common.database.domain.dao.GoalDao
-import com.deviar.petask.common.database.domain.dao.PetDao
-import com.deviar.petask.common.database.domain.dao.UserDao
+import com.deviar.petask.pet.data.PetRepository
+import com.deviar.petask.common.account.data.UserRepository
+import com.deviar.petask.goals.data.GoalRepository
+import com.deviar.petask.common.database.dao.GoalDao
+import com.deviar.petask.common.database.dao.PetDao
+import com.deviar.petask.common.database.dao.UserDao
 import com.google.firebase.auth.FirebaseAuth
 import dagger.Module
 import dagger.Provides

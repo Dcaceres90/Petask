@@ -3,13 +3,11 @@ package com.deviar.petask.pet.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.deviar.petask.common.database.domain.usecase.DeletePetUseCase
-import com.deviar.petask.common.database.domain.usecase.GetPetUseCase
-import com.deviar.petask.common.database.domain.usecase.GetUserUseCase
-import com.deviar.petask.common.database.domain.usecase.UpdateCoinsUseCase
-import com.deviar.petask.common.database.domain.usecase.UpdateExpUseCase
-import com.deviar.petask.pet.domain.PetState
-import com.deviar.petask.pet.domain.PetUiState
+import com.deviar.petask.common.account.domain.usecase.DeletePetUseCase
+import com.deviar.petask.common.account.domain.usecase.GetPetUseCase
+import com.deviar.petask.common.account.domain.usecase.GetUserUseCase
+import com.deviar.petask.common.account.domain.usecase.UpdateCoinsUseCase
+import com.deviar.petask.common.account.domain.usecase.UpdateExpUseCase
 import com.deviar.petask.pet.domain.usecase.DecreaseHungerUseCase
 import com.deviar.petask.pet.domain.usecase.FeedPetUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel

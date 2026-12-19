@@ -22,11 +22,11 @@ import com.deviar.petask.tasks.ui.TasksScreen
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.deviar.petask.MainViewModel
-import com.deviar.petask.createpet.CreatePetScreen
+import com.deviar.petask.createpet.ui.CreatePetScreen
 import com.deviar.petask.goals.ui.GoalsScreen
 import com.deviar.petask.onboarding.ui.OnboardingScreen
-import com.deviar.petask.profile.ProfileScreen
-import com.deviar.petask.profile.ProfileViewModel
+import com.deviar.petask.profile.ui.ProfileScreen
+import com.deviar.petask.profile.ui.ProfileViewModel
 import com.deviar.petask.tasks.ui.TaskViewModel
 import java.util.Date
 

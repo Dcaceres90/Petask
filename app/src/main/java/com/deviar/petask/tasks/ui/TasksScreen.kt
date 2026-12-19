@@ -1,7 +1,6 @@
 package com.deviar.petask.tasks.ui
 
 import android.os.Build
-import android.util.Log
 import androidx.annotation.RequiresApi
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -52,19 +51,19 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.deviar.petask.common.database.data.model.TaskModel
+import com.deviar.petask.common.database.model.TaskModel
 import com.deviar.petask.common.ui.components.dialog.FormAlertDialog
 import com.deviar.petask.common.ui.components.button.ButtonFloating
 import com.deviar.petask.common.ui.theme.GoldCoin
 import com.deviar.petask.common.ui.theme.Secondary
 import com.deviar.petask.common.utils.LevelDificult
 import com.deviar.petask.common.utils.SwipeToDeleteContainer
-import com.deviar.petask.tasks.domain.DateState
-import com.deviar.petask.tasks.domain.FormTaskState
-import com.deviar.petask.tasks.domain.HorizotalListState
-import com.deviar.petask.tasks.domain.TaskState
+import com.deviar.petask.tasks.ui.state.DateState
+import com.deviar.petask.tasks.ui.state.FormTaskState
+import com.deviar.petask.tasks.ui.state.HorizotalListState
+import com.deviar.petask.tasks.ui.state.TaskState
 import kotlinx.coroutines.launch
-import com.deviar.petask.tasks.domain.TasksListUiState
+import com.deviar.petask.tasks.ui.state.TasksListUiState
 import kotlinx.coroutines.delay
 import java.text.SimpleDateFormat
 import java.util.Date

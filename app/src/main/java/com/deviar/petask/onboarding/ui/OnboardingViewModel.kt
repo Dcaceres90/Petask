@@ -2,13 +2,12 @@ package com.deviar.petask.onboarding.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.deviar.petask.common.database.data.UserRepository
-import com.deviar.petask.common.database.data.model.PetModel
-import com.deviar.petask.common.database.data.model.PetType
-import com.deviar.petask.common.database.data.model.UserModel
-import com.deviar.petask.common.database.domain.usecase.CreatePetUseCase
-import com.deviar.petask.common.database.domain.usecase.CreateUserUseCase
-import com.deviar.petask.onboarding.domain.OnboardingUiState
+import com.deviar.petask.common.account.data.UserRepository
+import com.deviar.petask.common.database.model.PetModel
+import com.deviar.petask.common.database.model.PetType
+import com.deviar.petask.common.database.model.UserModel
+import com.deviar.petask.createpet.domain.CreatePetUseCase
+import com.deviar.petask.common.account.domain.usecase.CreateUserUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

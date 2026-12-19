@@ -20,7 +20,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.deviar.petask.common.database.data.model.GoalType
+import com.deviar.petask.common.database.model.GoalType
 import com.deviar.petask.common.ui.components.button.FloatingButton
 import com.deviar.petask.common.ui.components.dialog.AddDialog
 import com.deviar.petask.goals.ui.component.GoalItem

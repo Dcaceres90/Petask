@@ -1,6 +1,6 @@
 package com.deviar.petask.goals.ui.state
 
-import com.deviar.petask.common.database.data.model.GoalType
+import com.deviar.petask.common.database.model.GoalType
 
 data class GoalUiState (
     val goalId: String = "",

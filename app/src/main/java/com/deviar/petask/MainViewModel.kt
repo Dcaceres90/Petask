@@ -6,8 +6,8 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.deviar.petask.auth.domain.SignOutUseCase
-import com.deviar.petask.common.database.domain.usecase.GetPetUseCase
-import com.deviar.petask.common.database.domain.usecase.GetUserUseCase
+import com.deviar.petask.common.account.domain.usecase.GetPetUseCase
+import com.deviar.petask.common.account.domain.usecase.GetUserUseCase
 import com.google.firebase.Firebase
 import com.google.firebase.auth.auth
 import dagger.hilt.android.lifecycle.HiltViewModel
